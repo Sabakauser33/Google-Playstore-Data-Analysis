@@ -37,6 +37,3 @@ Author
 Saba Kauser
 MCA Student | Aspiring Data Analyst
 
-Author
-Saba Kauser
-MCA Student | Aspiring Data Analyst
